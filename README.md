@@ -12,4 +12,4 @@ This repo is where I practise before doing the real labs
 
 Here is a link:[Microsoft Entra documentation](https://learn.microsoft.com/entra/)
 
-![A practice screenshot](screenshots/practice-shot.png)
+![A practice screenshot](docs/screenshots/practice-shot.png)
