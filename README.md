@@ -10,4 +10,4 @@ This repo is where I practise before doing the real labs
 
 **Bold text** is done with two asterisks.
 
-Here is a link:{Microsoft Entra documentation](https://learn.microsoft.com/entra/)
+Here is a link:[Microsoft Entra documentation](https://learn.microsoft.com/entra/)
